@@ -1,0 +1,356 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nath\\source\\repos\\Practico2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\deliveries\\apidelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:deliveries\\apidelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\interfaces\\ireportprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:interfaces\\ireportprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\interfaces\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:interfaces\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\interfaces\\ireportdelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:interfaces\\ireportdelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\deliveries\\sharedfolderdelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:deliveries\\sharedfolderdelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\deliveries\\emaildelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:deliveries\\emaildelivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\decorators\\watermarkdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:decorators\\watermarkdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\decorators\\reportdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:decorators\\reportdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\decorators\\headerdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:decorators\\headerdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\processors\\basicprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:processors\\basicprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\formatters\\csvformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:formatters\\csvformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\factories\\reportfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:factories\\reportfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\formatters\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:formatters\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\formatters\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:formatters\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\processors\\encryptedprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:processors\\encryptedprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\processors\\detailedprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:processors\\detailedprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|c:\\users\\nath\\source\\repos\\practico2\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0BC4F38-9F05-48E5-B9D8-905ABAC3A88C}|Practico2.csproj|solutionrelative:models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:16:26.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:42:52.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Services\\ReportService.cs",
+              "RelativeToolTip": "Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:03:34.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IReportProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Interfaces\\IReportProcessor.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReportProcessor.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Interfaces\\IReportProcessor.cs",
+              "RelativeToolTip": "Interfaces\\IReportProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:51:37.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IReportFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Interfaces\\IReportFormatter.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReportFormatter.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Interfaces\\IReportFormatter.cs",
+              "RelativeToolTip": "Interfaces\\IReportFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:54:15.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IReportDelivery.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Interfaces\\IReportDelivery.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IReportDelivery.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Interfaces\\IReportDelivery.cs",
+              "RelativeToolTip": "Interfaces\\IReportDelivery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:57:08.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "APIDelivery.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Deliveries\\APIDelivery.cs",
+              "RelativeDocumentMoniker": "Deliveries\\APIDelivery.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Deliveries\\APIDelivery.cs",
+              "RelativeToolTip": "Deliveries\\APIDelivery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:01:44.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SharedFolderDelivery.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Deliveries\\SharedFolderDelivery.cs",
+              "RelativeDocumentMoniker": "Deliveries\\SharedFolderDelivery.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Deliveries\\SharedFolderDelivery.cs",
+              "RelativeToolTip": "Deliveries\\SharedFolderDelivery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:01:32.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailDelivery.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Deliveries\\EmailDelivery.cs",
+              "RelativeDocumentMoniker": "Deliveries\\EmailDelivery.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Deliveries\\EmailDelivery.cs",
+              "RelativeToolTip": "Deliveries\\EmailDelivery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:01:05.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WatermarkDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Decorators\\WatermarkDecorator.cs",
+              "RelativeDocumentMoniker": "Decorators\\WatermarkDecorator.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Decorators\\WatermarkDecorator.cs",
+              "RelativeToolTip": "Decorators\\WatermarkDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:02:16.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Decorators\\ReportDecorator.cs",
+              "RelativeDocumentMoniker": "Decorators\\ReportDecorator.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Decorators\\ReportDecorator.cs",
+              "RelativeToolTip": "Decorators\\ReportDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:08:10.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HeaderDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Decorators\\HeaderDecorator.cs",
+              "RelativeDocumentMoniker": "Decorators\\HeaderDecorator.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Decorators\\HeaderDecorator.cs",
+              "RelativeToolTip": "Decorators\\HeaderDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:02:31.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BasicProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Processors\\BasicProcessor.cs",
+              "RelativeDocumentMoniker": "Processors\\BasicProcessor.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Processors\\BasicProcessor.cs",
+              "RelativeToolTip": "Processors\\BasicProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:58:53.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CSVFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Formatters\\CSVFormatter.cs",
+              "RelativeDocumentMoniker": "Formatters\\CSVFormatter.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Formatters\\CSVFormatter.cs",
+              "RelativeToolTip": "Formatters\\CSVFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:00:33.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReportFactory.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Factories\\ReportFactory.cs",
+              "RelativeDocumentMoniker": "Factories\\ReportFactory.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Factories\\ReportFactory.cs",
+              "RelativeToolTip": "Factories\\ReportFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:03:14.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExcelFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Formatters\\ExcelFormatter.cs",
+              "RelativeDocumentMoniker": "Formatters\\ExcelFormatter.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Formatters\\ExcelFormatter.cs",
+              "RelativeToolTip": "Formatters\\ExcelFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:00:16.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PDFFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Formatters\\PDFFormatter.cs",
+              "RelativeDocumentMoniker": "Formatters\\PDFFormatter.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Formatters\\PDFFormatter.cs",
+              "RelativeToolTip": "Formatters\\PDFFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:00:02.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EncryptedProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Processors\\EncryptedProcessor.cs",
+              "RelativeDocumentMoniker": "Processors\\EncryptedProcessor.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Processors\\EncryptedProcessor.cs",
+              "RelativeToolTip": "Processors\\EncryptedProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:59:26.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DetailedProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Processors\\DetailedProcessor.cs",
+              "RelativeDocumentMoniker": "Processors\\DetailedProcessor.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Processors\\DetailedProcessor.cs",
+              "RelativeToolTip": "Processors\\DetailedProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:59:09.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Report.cs",
+              "DocumentMoniker": "C:\\Users\\nath\\source\\repos\\Practico2\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "Models\\Report.cs",
+              "ToolTip": "C:\\Users\\nath\\source\\repos\\Practico2\\Models\\Report.cs",
+              "RelativeToolTip": "Models\\Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:43:21.907Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
